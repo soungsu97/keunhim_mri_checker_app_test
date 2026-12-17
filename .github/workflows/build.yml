@@ -1,0 +1,19 @@
+name: Build Windows EXE
+Copy path
+on:
+Copy path
+push:
+Copy path
+branches:2 items
+Copy path
+workflow_dispatch: null
+Copy path
+jobs:
+Copy path
+build:
+Copy path
+runs-on: windows-latest
+Copy path
+env:1 key
+Copy path
+steps:5 items
